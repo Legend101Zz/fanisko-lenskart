@@ -10,3 +10,6 @@
 
 ### 2026-05-14
 - Simplify the cold start so the old behaviour stays reachable behind the same flag.
+
+### 2026-05-15
+- Fix the date formatting so a stale cache cannot outlive its source.
