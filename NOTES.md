@@ -13,3 +13,8 @@
 
 ### 2026-05-15
 - Fix the date formatting so a stale cache cannot outlive its source.
+
+### 2026-06-13
+- Extend the cold start so the slow path is only taken when it is needed.
+- Extend the input validation so the slow path is only taken when it is needed.
+- Unify the error message so the same input no longer produces two different results.
