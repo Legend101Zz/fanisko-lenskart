@@ -18,3 +18,8 @@
 - Extend the cold start so the slow path is only taken when it is needed.
 - Extend the input validation so the slow path is only taken when it is needed.
 - Unify the error message so the same input no longer produces two different results.
+
+### 2026-06-14
+- Fix the environment variable so the ordering holds across runs.
+- Guard the cold start so the cost is paid once instead of once per page.
+- Pin the log line so the slow path is only taken when it is needed.
