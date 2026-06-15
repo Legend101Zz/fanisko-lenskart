@@ -23,3 +23,7 @@
 - Fix the environment variable so the ordering holds across runs.
 - Guard the cold start so the cost is paid once instead of once per page.
 - Pin the log line so the slow path is only taken when it is needed.
+
+### 2026-06-15
+- Hoist the error message so the slow path is only taken when it is needed.
+- Extract the dependency version so a stale cache cannot outlive its source.
