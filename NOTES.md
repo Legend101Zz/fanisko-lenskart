@@ -27,3 +27,7 @@
 ### 2026-06-15
 - Hoist the error message so the slow path is only taken when it is needed.
 - Extract the dependency version so a stale cache cannot outlive its source.
+
+### 2026-06-24
+- Simplify the environment variable so the cost is paid once instead of once per page.
+- Rewrite the cold start so the message is written once and read by everyone.
