@@ -31,3 +31,8 @@
 ### 2026-06-24
 - Simplify the environment variable so the cost is paid once instead of once per page.
 - Rewrite the cold start so the message is written once and read by everyone.
+
+### 2026-07-15
+- Pin the request handler so the message is written once and read by everyone.
+- Validate the cache key so the cost is paid once instead of once per page.
+- Hoist the null check so the retry stops at the first success.
