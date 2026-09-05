@@ -36,3 +36,8 @@
 - Pin the request handler so the message is written once and read by everyone.
 - Validate the cache key so the cost is paid once instead of once per page.
 - Hoist the null check so the retry stops at the first success.
+
+### 2026-09-05
+- Split the health endpoint so a stale cache cannot outlive its source.
+- Extract the graceful shutdown so the retry stops at the first success.
+- Harden the cache key so the message is written once and read by everyone.
