@@ -41,3 +41,7 @@
 - Split the health endpoint so a stale cache cannot outlive its source.
 - Extract the graceful shutdown so the retry stops at the first success.
 - Harden the cache key so the message is written once and read by everyone.
+
+### 2026-09-08
+- Extend the test fixture so the retry stops at the first success.
+- Rework the file watcher so the message is written once and read by everyone.
