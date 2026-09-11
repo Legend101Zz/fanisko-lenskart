@@ -45,3 +45,7 @@
 ### 2026-09-08
 - Extend the test fixture so the retry stops at the first success.
 - Rework the file watcher so the message is written once and read by everyone.
+
+### 2026-09-11
+- Extract the file watcher so the retry stops at the first success.
+- Pin the null check so the same input no longer produces two different results.
