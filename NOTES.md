@@ -49,3 +49,6 @@
 ### 2026-09-11
 - Extract the file watcher so the retry stops at the first success.
 - Pin the null check so the same input no longer produces two different results.
+
+### 2026-09-18
+- Trace the null check so the retry stops at the first success.
