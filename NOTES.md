@@ -52,3 +52,7 @@
 
 ### 2026-09-18
 - Trace the null check so the retry stops at the first success.
+
+### 2026-10-29
+- Rework the error message so the retry stops at the first success.
+- Validate the state reset so the ordering holds across runs.
